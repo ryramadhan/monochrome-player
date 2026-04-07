@@ -1,0 +1,25 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f0f0f"/>
+      <stop offset="1" stop-color="#2a2a2a"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 380) rotate(55) scale(560 560)">
+      <stop stop-color="rgba(245,245,245,0.12)"/>
+      <stop offset="1" stop-color="rgba(245,245,245,0)"/>
+    </radialGradient>
+    <filter id="n" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.06"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#g)"/>
+  <circle cx="520" cy="420" r="520" fill="url(#r)"/>
+  <path d="M220 780C420 610 520 610 710 700C900 790 1010 770 1110 690" stroke="rgba(245,245,245,0.16)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 860C410 660 560 660 760 760C960 860 1070 850 1160 780" stroke="rgba(245,245,245,0.10)" stroke-width="2" stroke-linecap="round"/>
+  <rect width="1200" height="1200" filter="url(#n)" opacity="0.7"/>
+</svg>
+
